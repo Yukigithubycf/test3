@@ -59,7 +59,6 @@ const LoveSection: React.FC = () => {
           
           <Heart 
             size={120} 
-            weight="fill" // Lucide 的 fill 属性不生效，需要用 fill 属性
             fill="white"
             className="text-white drop-shadow-[0_0_20px_rgba(255,255,255,0.8)]"
           />
